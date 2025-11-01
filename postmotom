@@ -2,3 +2,7 @@
 solved using the pathlib lib with the Path.cwd().parent
 with the help of googling how to find the parent dir
 which i would say if that was not there i would have not done anything man 
+
+2: error when installing the libs by making the string into a list
+
+solved it was the problem of me not know what it did. first it split every single letter now it only splits the word
