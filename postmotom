@@ -1,0 +1,4 @@
+1: trying to find the parent dir
+solved using the pathlib lib with the Path.cwd().parent
+with the help of googling how to find the parent dir
+which i would say if that was not there i would have not done anything man 
