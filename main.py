@@ -19,7 +19,7 @@ current_dir = os.getcwd()
 
 
 """
-
+liebs = None
 print("Hello this is virtual environment setup for python by NoSpaceWhy")
 print("\n\n")
 
@@ -48,8 +48,9 @@ if venv_file_exists == True:
     print("This venv folder name exists please again enter the name of the venv file.\n")
     venv_name = input("Please Enter the venv environment name\n:-")
 
-os.system(f'python3 -m venv {venv_name}')
-os.system(f'source ./{venv_name}/bin/activate.fish')
+# important
+# os.system(f'python3 -m venv {venv_name}')
+# os.system(f'source ./{venv_name}/bin/activate.fish')
 
 # libs setting up
 lib = input("Please Enter the libraries you want to install with the venv environment(It will use pip)\nif you want to add more libs just add a space in between each lib\n:-")
@@ -71,10 +72,12 @@ else:
 
     
     for lib in libs:
+        
+        lib = liebs
         with open(f"{requirements_file}", "w") as file:
-            file.write(f"{lib}\n")
+            file.write(f"{liebs}\n")
 
-    os.system(f'pip3 install -r requirements.txt')
+    # os.system(f'pip3 install -r requirements.txt')
 
 print("To add more in libs add the libs you want in the requirements.txt file and run 'pip install -r requirements.txt' \n")
 
