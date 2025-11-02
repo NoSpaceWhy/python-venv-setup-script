@@ -20,6 +20,8 @@ current_dir = os.getcwd()
 
 """
 liebs = None
+i = 0
+
 print("Hello this is virtual environment setup for python by NoSpaceWhy")
 print("\n\n")
 
@@ -49,11 +51,11 @@ if venv_file_exists == True:
     venv_name = input("Please Enter the venv environment name\n:-")
 
 # important
-# os.system(f'python3 -m venv {venv_name}')
-# os.system(f'source ./{venv_name}/bin/activate.fish')
+os.system(f'python3 -m venv {venv_name}')
+os.system(f'source ./{venv_name}/bin/activate.fish')
 
 # libs setting up
-lib = input("Please Enter the libraries you want to install with the venv environment(It will use pip)\nif you want to add more libs just add a space in between each lib\n:-")
+lib = input("Please Enter the libraries you want to install with the venv environment(It will use pip)\nif you want to add more libs just add a space in between each lib\n\033[91m now this does not downloads it only makes the requirements file\033[0m\n:-")
 print("\nSetting up requirements.txt\n")
 
 if lib.strip() == '':
@@ -70,14 +72,14 @@ else:
             requirements_file = "requirement.txt"
     # print(files)
 
-    
-    for lib in libs:
-        
-        lib = liebs
-        with open(f"{requirements_file}", "w") as file:
-            file.write(f"{liebs}\n")
+    # while i == len(libs):
+    #     liebs = libs[i]
+    #     i+=1
 
-    # os.system(f'pip3 install -r requirements.txt')
+    with open(f"{requirements_file}", "w") as file:
+        file.write(f"{liebs}\n")
+
+    os.system(f'pip3 install -r requirements.txt')
 
 print("To add more in libs add the libs you want in the requirements.txt file and run 'pip install -r requirements.txt' \n")
 
